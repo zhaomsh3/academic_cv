@@ -769,10 +769,40 @@
 }
 
 // --------------------------------------------------------------------------
-// Visual Refinements (Dec 2026)
+// Visual Refinements & Hugo Blox Base Theme Resets (Dec 2026)
 // --------------------------------------------------------------------------
 .mz-hero {
-  background: radial-gradient(ellipse 55% 85% at 10% 0%, rgba(79, 58, 128, 0.07), rgba(79, 58, 128, 0) 70%);
+  background: transparent !important;
+}
+
+// 1. Override Wowchemy's `details p { border-left: 1px solid rgba(0,0,0,.8) }`
+details.mz-pub-card p,
+.dark details.mz-pub-card p,
+.wg-markdown details.mz-pub-card p {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  border-left: none !important;
+}
+
+// 2. Override Wowchemy's global `svg { fill: currentColor }` so line-art stays hollow
+.mz-focus-icon svg,
+.mz-focus-icon svg *,
+.mz-pub-search svg,
+.mz-pub-search svg * {
+  fill: none !important;
+  stroke: currentColor !important;
+}
+
+// 3. Harmonize Hugo Blox footer links & CC icons with editorial palette
+.site-footer a,
+.site-footer .footer-license-icons i {
+  color: var(--mz-muted) !important;
+  transition: color 0.18s ease;
+}
+
+.site-footer a:hover,
+.site-footer a:hover i {
+  color: var(--mz-purple) !important;
 }
 
 .mz-eyebrow {

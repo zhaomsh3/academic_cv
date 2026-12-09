@@ -21,8 +21,7 @@ sections:
         <div class="mz-section" id="publications">
           <div class="mz-pub-search" role="search" style="margin-bottom: 32px;">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-            <input class="mz-pub-search-input" id="mz-pub-search-input" type="search" placeholder="Search publications by title, co-author, journal, keyword, or year…" aria-label="Search publications" autocomplete="off">
-            <span class="mz-pub-search-status" id="mz-pub-search-status">8 articles</span>
+            <input class="mz-pub-search-input" id="mz-pub-search-input" type="search" placeholder="Search publications by title, keyword, or year…" aria-label="Search publications" autocomplete="off">
             <button class="mz-pub-search-clear" id="mz-pub-search-clear" type="button">Clear</button>
           </div>
           <div id="mz-research-pub-list">
@@ -127,7 +126,7 @@ sections:
             <dd><em>Cities</em>; <em>npj Sustainable Mobility and Transport</em>; <em>Sustainable Cities and Society</em>; <em>Transport Policy</em>; <em>International Journal of Sustainable Transportation</em>; <em>Computational Urban Science</em>; <em>Scientific Reports</em>.</dd>
           </dl>
         </div>
-        <script>(function(){var i=document.getElementById("mz-pub-search-input"),s=document.getElementById("mz-pub-search-status"),c=document.getElementById("mz-pub-search-clear"),e=document.getElementById("mz-pub-empty"),cats=Array.prototype.slice.call(document.querySelectorAll("#mz-research-pub-list .mz-pub-cat")),items=Array.prototype.slice.call(document.querySelectorAll("#mz-research-pub-list .mz-pub-item"));if(!i||!items.length)return;function u(){var q=i.value.trim().toLowerCase(),t=q?q.split(/\s+/).filter(Boolean):[],tot=0;cats.forEach(function(cat){var cv=0;Array.prototype.slice.call(cat.querySelectorAll(".mz-pub-item")).forEach(function(it){var show=!t.length||t.every(function(w){return it.textContent.toLowerCase().indexOf(w)!==-1;});it.classList.toggle("is-hidden",!show);if(show){cv++;tot++;}});cat.classList.toggle("is-hidden",cv===0);});if(s)s.textContent=t.length?(tot+" / "+items.length+" matched"):(items.length+" articles");if(c)c.classList.toggle("is-visible",t.length>0);if(e)e.classList.toggle("is-visible",t.length>0&&tot===0);}i.addEventListener("input",u);if(c)c.addEventListener("click",function(){i.value="";u();i.focus();});})();</script>
+        <script>(function(){var i=document.getElementById("mz-pub-search-input"),c=document.getElementById("mz-pub-search-clear"),e=document.getElementById("mz-pub-empty"),cats=Array.prototype.slice.call(document.querySelectorAll("#mz-research-pub-list .mz-pub-cat")),items=Array.prototype.slice.call(document.querySelectorAll("#mz-research-pub-list .mz-pub-item"));if(!i||!items.length)return;function u(){var q=i.value.trim().toLowerCase(),t=q?q.split(/\s+/).filter(Boolean):[],tot=0;cats.forEach(function(cat){var cv=0;Array.prototype.slice.call(cat.querySelectorAll(".mz-pub-item")).forEach(function(it){var show=!t.length||t.every(function(w){return it.textContent.toLowerCase().indexOf(w)!==-1;});it.classList.toggle("is-hidden",!show);if(show){cv++;tot++;}});cat.classList.toggle("is-hidden",cv===0);});if(c)c.classList.toggle("is-visible",t.length>0);if(e)e.classList.toggle("is-visible",t.length>0&&tot===0);}i.addEventListener("input",u);if(c)c.addEventListener("click",function(){i.value="";u();i.focus();});})();</script>
     design:
       columns: '1'
       spacing:

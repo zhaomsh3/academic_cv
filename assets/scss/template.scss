@@ -25,10 +25,13 @@
 
 body,
 .page-body,
+.home-section,
+.home-section-bg,
 .wg-hero,
 .wg-markdown,
 .page-footer {
   background-color: var(--mz-paper) !important;
+  background-image: none !important;
   color: var(--mz-ink);
   font-family: var(--mz-sans);
   font-size: 17px;
