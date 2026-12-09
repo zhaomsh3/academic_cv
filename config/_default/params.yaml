@@ -18,9 +18,9 @@ marketing:
   seo:
     site_type: Academic Profile
     local_business_type: ''
-    org_name: ''
-    description: 'A highly-customizable Hugo academic profile.'
-    twitter: 'GetResearchDev'
+    org_name: 'The University of Hong Kong'
+    description: 'Academic homepage of Dr. Mushu Zhao (赵沐舒), Post-doctoral Fellow in the Department of Urban Planning and Design, The University of Hong Kong. Research in climate-responsive urbanism and green transportation.'
+    twitter: ''
   analytics:
     google_analytics: ''
     baidu_tongji: ''
@@ -40,8 +40,8 @@ header:
     show_logo: true
     show_language: false
     show_day_night: false
-    show_search: true
-    highlight_active_link: false
+    show_search: false
+    highlight_active_link: true
 
 # Site footer
 

@@ -1,10 +1,902 @@
-// Make page header alignment consistent with widget page header alignment
-.universal-wrapper h1 {
-  text-align: center;
-  font-family:"Noto Serif", Georgia, serif;
+// ==========================================================================
+// Mushu Zhao — Yingdan Lu Editorial Academic Components (Hugo Blox)
+// ==========================================================================
+
+.mz-hero {
+  padding: 60px 0 36px;
 }
 
-// Center the CTA shortcode button
-.cta-group {
+.mz-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(150px, 24%) 1fr;
+  gap: clamp(24px, 4.5vw, 48px);
+  align-items: center;
+}
+
+.mz-portrait {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 3 / 4;
+  height: auto;
+  border-radius: 6px;
+  padding: 5px;
+  background: var(--mz-card);
+  border: 1px solid var(--mz-purple-line);
+  box-shadow: 0 2px 12px rgba(32, 29, 38, 0.05);
+  object-fit: cover;
+  object-position: center top;
+}
+
+.mz-eyebrow {
+  margin: 0 0 10px;
+  font-family: var(--mz-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--mz-purple);
+}
+
+.mz-hero h1,
+.mz-section h2,
+.mz-page-head h1,
+.mz-focus-card h3,
+.mz-pub-title,
+.mz-cat-title,
+.mz-course-card h3 {
+  font-variation-settings: "SOFT" 0, "WONK" 0;
+}
+
+.mz-hero h1 {
+  margin: 0 0 10px;
+  font-family: var(--mz-serif);
+  font-size: 2.9rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: var(--mz-ink);
+}
+
+.mz-hero h1 .mz-zh {
+  font-family: var(--mz-zh-font);
+  font-size: 0.68em;
+  font-weight: 400;
+  color: var(--mz-muted);
+  margin-left: 10px;
+}
+
+.mz-hero-role {
+  margin: 0 0 22px;
+  font-size: 1.04rem;
+  line-height: 1.55;
+  color: var(--mz-muted);
+}
+
+.mz-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.mz-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 15px;
+  border-radius: 999px;
+  border: 1px solid var(--mz-purple-line);
+  background: var(--mz-card);
+  font-family: var(--mz-mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--mz-ink) !important;
+  text-decoration: none !important;
+  transition: all 0.18s ease;
+}
+
+.mz-pill:hover {
+  border-color: var(--mz-purple);
+  background: var(--mz-purple-soft);
+  color: var(--mz-purple) !important;
+}
+
+.mz-pill-primary {
+  border-color: var(--mz-purple);
+  background: var(--mz-purple-soft);
+  color: var(--mz-purple) !important;
+  font-weight: 500;
+}
+
+.mz-pill-primary:hover {
+  background: var(--mz-purple);
+  color: #ffffff !important;
+}
+
+// Page header (Research / Teaching)
+.mz-page-head {
+  padding: 50px 0 20px;
+}
+
+.mz-page-head h1 {
+  margin: 0 0 12px;
+  font-family: var(--mz-serif);
+  font-size: 2.75rem;
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--mz-ink);
+}
+
+.mz-page-lead {
+  margin: 0 0 20px;
+  max-width: 680px;
+  color: var(--mz-muted);
+  font-size: 1.02rem;
+}
+
+.mz-jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.mz-jump-links a {
+  font-family: var(--mz-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--mz-muted) !important;
+  text-decoration: none !important;
+}
+
+.mz-jump-links a:hover {
+  color: var(--mz-purple) !important;
+}
+
+// Sections
+.mz-section {
+  padding: 36px 0;
+  scroll-margin-top: 72px;
+}
+
+.mz-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-bottom: 24px;
+}
+
+.mz-section h2 {
+  margin: 0;
+  font-family: var(--mz-serif);
+  font-size: 1.88rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--mz-ink);
+}
+
+.mz-section-note {
+  font-family: var(--mz-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--mz-muted);
+}
+
+.mz-prose p {
+  margin: 0 0 16px;
+  color: var(--mz-ink);
+}
+
+.mz-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.mz-more-link {
+  display: inline-block;
+  margin-top: 22px;
+  font-family: var(--mz-sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--mz-purple) !important;
+  border-bottom: 1px solid var(--mz-purple-line);
+  padding-bottom: 2px;
+  text-decoration: none !important;
+}
+
+.mz-more-link:hover {
+  border-bottom-color: var(--mz-purple);
+}
+
+// 2x2 Clickable Focus Cards (Research Areas) with Minimalist Line Icons
+.mz-focus-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.mz-focus-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--mz-card);
+  border: 1px solid var(--mz-rule);
+  border-top: 3px solid var(--mz-purple);
+  border-radius: 10px;
+  padding: 22px 24px;
+  color: inherit !important;
+  text-decoration: none !important;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.mz-focus-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--mz-purple-line);
+  border-top-color: var(--mz-purple);
+  box-shadow: 0 6px 20px rgba(79, 58, 128, 0.07);
+}
+
+.mz-focus-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.mz-focus-icon {
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  background: var(--mz-purple-soft);
+  color: var(--mz-purple);
+}
+
+.mz-focus-arrow {
+  font-family: var(--mz-mono);
+  font-size: 0.85rem;
+  color: var(--mz-purple-line);
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.mz-focus-card:hover .mz-focus-arrow {
+  color: var(--mz-purple);
+  transform: translateX(3px);
+}
+
+.mz-focus-card h3 {
+  margin: 0 0 8px;
+  font-family: var(--mz-serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--mz-ink);
+  transition: color 0.18s ease;
+}
+
+.mz-focus-card:hover h3 {
+  color: var(--mz-purple);
+}
+
+.mz-focus-card p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--mz-muted);
+}
+
+// Publication Search Bar
+.mz-pub-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding: 9px 14px;
+  background: var(--mz-card);
+  border: 1px solid var(--mz-purple-line);
+  border-radius: 8px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.mz-pub-search:focus-within {
+  border-color: var(--mz-purple);
+  box-shadow: 0 0 0 3px var(--mz-purple-soft);
+}
+
+.mz-pub-search svg {
+  color: var(--mz-purple);
+  flex-shrink: 0;
+}
+
+.mz-pub-search-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-family: var(--mz-sans);
+  font-size: 0.92rem;
+  color: var(--mz-ink);
+  outline: none;
+}
+
+.mz-pub-search-input::placeholder {
+  color: var(--mz-muted);
+}
+
+.mz-pub-search-status {
+  font-family: var(--mz-sans);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--mz-muted);
+  white-space: nowrap;
+}
+
+.mz-pub-search-clear {
+  display: none;
+  padding: 2px 8px;
+  border-radius: 5px;
+  border: 1px solid var(--mz-purple-line);
+  background: var(--mz-purple-soft);
+  color: var(--mz-purple);
+  font-family: var(--mz-mono);
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+.mz-pub-search-clear.is-visible {
+  display: inline-block;
+}
+
+.mz-pub-card.is-hidden {
+  display: none;
+}
+
+.mz-pub-empty {
+  display: none;
+  padding: 24px 16px;
+  text-align: center;
+  background: var(--mz-card);
+  border: 1px dashed var(--mz-purple-line);
+  border-radius: 10px;
+  font-family: var(--mz-mono);
+  font-size: 0.8rem;
+  color: var(--mz-muted);
+}
+
+.mz-pub-empty.is-visible {
+  display: block;
+}
+
+// Expandable Home Publication Cards
+.mz-pub-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mz-pub-card {
+  background: var(--mz-card);
+  border: 1px solid var(--mz-rule);
+  border-radius: 10px;
+  padding: 20px 24px;
+  transition: border-color 0.18s ease;
+}
+
+.mz-pub-card:hover {
+  border-color: var(--mz-purple-line);
+}
+
+.mz-pub-card summary {
+  list-style: none;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.mz-pub-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.mz-pub-toggle {
+  font-family: var(--mz-mono);
+  font-size: 1.05rem;
+  line-height: 1.45;
+  color: var(--mz-purple);
+  transition: transform 0.18s ease;
+  text-align: center;
+  user-select: none;
+}
+
+.mz-pub-card[open] .mz-pub-toggle {
+  transform: rotate(45deg);
+}
+
+.mz-pub-title {
+  margin: 0 0 7px;
+  font-family: var(--mz-serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.46;
+  color: var(--mz-ink);
+}
+
+.mz-pub-title a {
+  color: var(--mz-ink) !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid transparent;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+.mz-pub-title a:hover {
+  color: var(--mz-purple) !important;
+  border-bottom-color: var(--mz-purple-line);
+}
+
+.mz-pub-authors {
+  margin: 0 0 2px;
+  font-family: var(--mz-sans);
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: var(--mz-muted);
+}
+
+.mz-pub-authors .mz-me {
+  color: var(--mz-ink);
+  font-weight: 600;
+}
+
+.mz-pub-venue {
+  margin: 0;
+  font-family: var(--mz-sans);
+  font-size: 0.91rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.55;
+  color: var(--mz-muted);
+}
+
+.mz-pub-venue .mz-venue {
+  color: var(--mz-purple);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.mz-year-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mz-year-btn {
+  padding: 4px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--mz-purple-line);
+  background: var(--mz-card);
+  font-family: var(--mz-mono);
+  font-size: 0.74rem;
+  font-weight: 400;
+  color: var(--mz-muted);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.mz-year-btn:hover {
+  border-color: var(--mz-purple);
+  color: var(--mz-purple);
+  background: var(--mz-purple-soft);
+}
+
+.mz-year-btn.active {
+  border-color: var(--mz-purple);
+  background: var(--mz-purple);
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.mz-pub-item.is-hidden,
+.mz-pub-cat.is-hidden {
+  display: none;
+}
+
+.mz-pub-details {
+  margin: 14px 0 0 32px;
+  padding-left: 16px;
+  border-left: 3px solid var(--mz-purple-soft);
+  font-size: 0.94rem;
+  color: var(--mz-muted);
+}
+
+.mz-pub-details p {
+  margin: 0 0 10px;
+}
+
+.mz-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.mz-badge-soft {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 6px;
+  background: var(--mz-purple-soft);
+  color: var(--mz-purple);
+  font-family: var(--mz-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.mz-badge-award {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--mz-honor-bg);
+  color: var(--mz-honor-text);
+  font-family: var(--mz-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+// Thematic Research Categories
+.mz-pub-cat {
+  margin-bottom: 42px;
+  scroll-margin-top: 84px;
+}
+
+.mz-pub-cat:last-child {
+  margin-bottom: 0;
+}
+
+.mz-cat-title {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--mz-purple);
+  font-family: var(--mz-serif);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--mz-ink);
+}
+
+.mz-pub-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--mz-rule);
+}
+
+.mz-pub-item:last-child {
+  border-bottom: none;
+}
+
+// Presentations
+.mz-talk-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mz-talk-item {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 18px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--mz-rule);
+  align-items: baseline;
+}
+
+.mz-talk-item:last-child {
+  border-bottom: none;
+}
+
+.mz-talk-year {
+  font-family: var(--mz-sans);
+  font-size: 0.88rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--mz-purple);
+}
+
+.mz-talk-body {
+  font-size: 0.98rem;
+  line-height: 1.66;
+  color: var(--mz-ink);
+}
+
+.mz-talk-meta {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.91rem;
+  color: var(--mz-muted);
+}
+
+.mz-talk-body .mz-venue {
+  color: var(--mz-purple);
+  font-style: italic;
+}
+
+.mz-talk-body .mz-loc {
+  font-family: var(--mz-sans);
+  font-size: 0.91rem;
+  color: var(--mz-muted);
+  margin-left: 0;
+}
+
+// Appointments & Education
+.mz-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  align-items: start;
+}
+
+.mz-cv-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mz-cv-rows li {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 14px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--mz-rule);
+  align-items: baseline;
+}
+
+.mz-cv-rows li:last-child {
+  border-bottom: none;
+}
+
+.mz-cv-date {
+  font-family: var(--mz-sans);
+  font-size: 0.86rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--mz-purple);
+}
+
+.mz-cv-role {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.97rem;
+  color: var(--mz-ink);
+}
+
+.mz-cv-org {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  color: var(--mz-muted);
+}
+
+// Course Cards
+.mz-course-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.mz-course-card {
+  background: var(--mz-card);
+  border: 1px solid var(--mz-rule);
+  border-radius: 10px;
+  padding: 24px 26px;
+}
+
+.mz-course-code {
+  margin: 0 0 8px;
+  font-family: var(--mz-mono);
+  font-size: 0.73rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--mz-purple);
+}
+
+.mz-course-card h3 {
+  margin: 0 0 8px;
+  font-family: var(--mz-serif);
+  font-size: 1.18rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--mz-purple);
+}
+
+.mz-course-card p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--mz-muted);
+}
+
+// Service
+.mz-service-list {
+  margin: 12px 0 0;
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 12px 20px;
+  font-size: 0.96rem;
+}
+
+.mz-service-list dt {
+  font-family: var(--mz-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--mz-purple);
+  padding-top: 4px;
+}
+
+.mz-service-list dd {
+  margin: 0;
+  color: var(--mz-ink);
+}
+
+@media (max-width: 720px) {
+  .mz-hero-grid,
+  .mz-focus-cards,
+  .mz-two-col,
+  .mz-talk-item,
+  .mz-cv-rows li,
+  .mz-service-list {
+    grid-template-columns: 1fr;
+  }
+
+  .mz-hero-grid {
+    gap: 22px;
+  }
+
+  .mz-portrait {
+    width: clamp(136px, 42vw, 190px);
+    max-width: 100%;
+  }
+
+  .mz-pub-search {
+    flex-wrap: wrap;
+  }
+}
+
+// --------------------------------------------------------------------------
+// Visual Refinements (Dec 2026)
+// --------------------------------------------------------------------------
+.mz-hero {
+  background: radial-gradient(ellipse 55% 85% at 10% 0%, rgba(79, 58, 128, 0.07), rgba(79, 58, 128, 0) 70%);
+}
+
+.mz-eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 8px;
+  row-gap: 2px;
+}
+
+.mz-eyebrow span {
+  white-space: nowrap;
+}
+
+.mz-eyebrow .mz-dot {
+  color: var(--mz-purple-line);
+}
+
+.mz-focus-arrow {
+  color: var(--mz-muted);
+  opacity: 0.55;
+}
+
+.mz-focus-card:hover .mz-focus-arrow {
+  opacity: 1;
+}
+
+@media (min-width: 721px) {
+  .mz-focus-card h3 {
+    min-height: 2.7em;
+  }
+}
+
+.mz-course-card {
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.mz-course-card:hover {
+  border-color: var(--mz-purple-line);
+  box-shadow: 0 6px 20px rgba(79, 58, 128, 0.06);
+}
+
+.mz-course-code {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 0 0 6px;
+  font-family: var(--mz-sans);
+  font-size: 0.73rem;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  color: #8a8494;
+}
+
+.mz-course-code .mz-code {
+  margin-left: auto;
+  color: #8a8494;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  font-variant-numeric: tabular-nums;
+}
+
+.mz-course-code .mz-sep {
+  color: var(--mz-purple-line);
+}
+
+@media (min-width: 721px) {
+  .mz-bg-aligned {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 36px;
+    row-gap: 0;
+    align-items: stretch;
+  }
+
+  .mz-bg-aligned > .mz-bg-col {
+    display: grid;
+    grid-row: 1 / span 5;
+    grid-template-rows: subgrid;
+  }
+
+  .mz-bg-aligned .mz-cv-rows {
+    display: grid;
+    grid-row: 2 / span 4;
+    grid-template-rows: subgrid;
+  }
+
+  .mz-bg-aligned .mz-cv-rows > li {
+    align-self: stretch;
+  }
+}
+
+@media (max-width: 720px) {
+  .mz-hero h1,
+.mz-section h2,
+.mz-page-head h1,
+.mz-focus-card h3,
+.mz-pub-title,
+.mz-cat-title,
+.mz-course-card h3 {
+  font-variation-settings: "SOFT" 0, "WONK" 0;
+}
+
+.mz-hero h1 {
+    font-size: 2.15rem;
+  }
+
+  .mz-section {
+    padding: 40px 0;
+  }
+
+  .mz-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .mz-cat-title {
+    display: block;
+    font-size: 1.12rem;
+    line-height: 1.38;
+  }
+
+  .mz-talk-body .mz-loc {
+    white-space: normal;
+  }
 }
